@@ -13,88 +13,97 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <!-- ================= HEADER / NAVBAR ================= -->
-  <header class="site-header">
-    <div class="container nav-container">
-      <a href="#" class="brand-logo" aria-label="Brand Home">
-        <img src="assets/Logo.png" alt="Logo" />
-      </a>
+  <!-- ================= TOP WRAPPER (NAV + HERO) ================= -->
+  <div class="top-hero-wrapper">
+    <header class="site-header">
+      <div class="container nav-container">
+        <div class="nav-left-group">
+          <a href="#" class="brand-logo" aria-label="Home">
+            <img src="assets/Logo.png" alt="Logo" />
+          </a>
 
-      <!-- Desktop Navigation -->
-      <nav class="desktop-nav" aria-label="Primary Navigation">
-        <ul class="nav-list">
-          <li><a href="#" class="nav-link active">Home</a></li>
-          <li><a href="#about" class="nav-link">About Us</a></li>
-          <li><a href="#services" class="nav-link">Our Services</a></li>
-          <li><a href="#pricing" class="nav-link">Pricing</a></li>
-          <li><a href="#faq" class="nav-link">FAQ</a></li>
-          <li><a href="#contact" class="nav-link">Contact</a></li>
-        </ul>
-      </nav>
+          <nav class="desktop-nav" aria-label="Primary Navigation">
+            <ul class="nav-list">
+              <li><a href="#" class="nav-link active">Home</a></li>
+              <li><a href="#about" class="nav-link">About Us</a></li>
+              <li><a href="#services" class="nav-link">Our Services</a></li>
+              <li><a href="#pricing" class="nav-link">Pricing</a></li>
+              <li><a href="#faq" class="nav-link">FAQ</a></li>
+              <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+          </nav>
+        </div>
 
-      <!-- Desktop CTA -->
-      <div class="nav-actions">
-        <a href="#contact" class="btn btn-navy">
-          <img src="assets/Contact-icon.png" alt="" class="btn-icon" />
-          <span>Contact Us</span>
-        </a>
-        <button
-          class="mobile-menu-btn"
-          id="menuToggle"
-          aria-label="Open Menu"
-          aria-expanded="false"
-        >
-          <img src="assets/Menu.png" alt="Menu" />
-        </button>
+        <div class="nav-actions">
+          <a href="#contact" class="btn btn-navy">
+            <img src="assets/Contact-icon.png" alt="" class="btn-icon" />
+            <span>Contact Us</span>
+          </a>
+
+          <button
+            class="mobile-menu-btn"
+            id="menuToggle"
+            aria-label="Toggle Menu"
+            aria-expanded="false"
+          >
+            <img src="assets/Menu.png" alt="Menu" />
+          </button>
+        </div>
       </div>
-    </div>
 
-    <!-- Mobile Slide-Down Drawer -->
-    <div class="mobile-drawer" id="mobileDrawer">
-      <ul class="mobile-nav-list">
-        <li>
-          <a href="#" class="mobile-link active">
-            <img src="assets/Home.png" alt="" /> Home
+      <!-- Mobile Navigation Drawer -->
+      <div class="mobile-drawer" id="mobileDrawer">
+        <div class="container mobile-drawer-inner">
+          <ul class="mobile-nav-list">
+            <li>
+              <a href="#" class="mobile-link active">
+                <img src="assets/Home.png" alt="" />
+                <span>Home</span>
+              </a>
+            </li>
+            <li>
+              <a href="#about" class="mobile-link">
+                <img src="assets/AboutUs.png" alt="" />
+                <span>About Us</span>
+              </a>
+            </li>
+            <li>
+              <a href="#services" class="mobile-link">
+                <img src="assets/Our Services.png" alt="" />
+                <span>Our Services</span>
+              </a>
+            </li>
+            <li>
+              <a href="#pricing" class="mobile-link">
+                <img src="assets/Pricing.png" alt="" />
+                <span>Pricing</span>
+              </a>
+            </li>
+            <li>
+              <a href="#faq" class="mobile-link">
+                <img src="assets/FAQ.png" alt="" />
+                <span>FAQ</span>
+              </a>
+            </li>
+            <li>
+              <a href="#contact" class="mobile-link">
+                <img src="assets/Contact.png" alt="" />
+                <span>Contact</span>
+              </a>
+            </li>
+          </ul>
+          <a href="#contact" class="btn btn-navy mobile-cta">
+            <img src="assets/Contact-icon.png" alt="" class="btn-icon" />
+            <span>Contact Us</span>
           </a>
-        </li>
-        <li>
-          <a href="#about" class="mobile-link">
-            <img src="assets/AboutUs.png" alt="" /> About Us
-          </a>
-        </li>
-        <li>
-          <a href="#services" class="mobile-link">
-            <img src="assets/Our Services.png" alt="" /> Our Services
-          </a>
-        </li>
-        <li>
-          <a href="#pricing" class="mobile-link">
-            <img src="assets/Pricing.png" alt="" /> Pricing
-          </a>
-        </li>
-        <li>
-          <a href="#faq" class="mobile-link">
-            <img src="assets/FAQ.png" alt="" /> FAQ
-          </a>
-        </li>
-        <li>
-          <a href="#contact" class="mobile-link">
-            <img src="assets/Contact.png" alt="" /> Contact
-          </a>
-        </li>
-      </ul>
-      <a href="#contact" class="btn btn-navy mobile-cta">
-        <img src="assets/Contact-icon.png" alt="" class="btn-icon" />
-        <span>Contact Us</span>
-      </a>
-    </div>
-  </header>
+        </div>
+      </div>
+    </header>
 
-  <main>
     <!-- ================= HERO SECTION ================= -->
     <section class="hero-section">
       <div class="container hero-grid">
-        <!-- Left Content -->
+        <!-- Left Text Column -->
         <div class="hero-content">
           <h1 class="hero-title">
             Simplifying<br />
@@ -119,15 +128,15 @@
 
           <ul class="hero-checklist">
             <li>
-              <img src="assets/check-sign.png" alt="Check" />
+              <img src="assets/check-sign.png" alt="" />
               <span>End-To-End Compliance Support</span>
             </li>
             <li>
-              <img src="assets/check-sign.png" alt="Check" />
+              <img src="assets/check-sign.png" alt="" />
               <span>Regulatory Filings Made Simple</span>
             </li>
             <li>
-              <img src="assets/check-sign.png" alt="Check" />
+              <img src="assets/check-sign.png" alt="" />
               <span>Tailored Solutions For Independent Analysts &amp; Firms</span>
             </li>
           </ul>
@@ -138,7 +147,7 @@
           </div>
         </div>
 
-        <!-- Right Visual Artwork -->
+        <!-- Right Visual Column -->
         <div class="hero-visual">
           <img
             src="assets/Vector1.png"
@@ -146,48 +155,21 @@
             class="decor-chevrons"
             aria-hidden="true"
           />
-
-          <div class="hero-illustration-wrapper">
-            <img
-              src="assets/Banner Image.png"
-              alt="Research Analyst Compliance Illustration"
-              class="hero-main-img"
-            />
-
-            <!-- Floating Card 1: Trusted By 250+ -->
-            <div class="floating-badge badge-trusted">
-              <div class="badge-icon-box">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                  <path
-                    d="M20 7H16V5C16 3.89 15.11 3 14 3H10C8.89 3 8 3.89 8 5V7H4C2.89 7 2 7.89 2 9V19C2 20.11 2.89 21 4 21H20C21.11 21 22 20.11 22 19V9C22 7.89 21.11 7 20 7ZM10 5H14V7H10V5Z"
-                    fill="#3F51B5"
-                  />
-                </svg>
-              </div>
-              <div class="badge-text">
-                <span class="badge-label">Trusted By</span>
-                <strong class="badge-metric">250+</strong>
-                <span class="badge-sub">Professionals</span>
-              </div>
-            </div>
-
-            <!-- Floating Card 2: 4.8 Clients Rating -->
-            <div class="floating-badge badge-rating">
-              <strong class="rating-score">4.8</strong>
-              <div class="rating-details">
-                <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
-                <span class="rating-label">Clients Rating</span>
-              </div>
-            </div>
-          </div>
+          <img
+            src="assets/Banner Image.png"
+            alt="Research Analyst Compliance Illustration"
+            class="hero-main-img"
+          />
         </div>
       </div>
     </section>
+  </div>
 
-    <!-- ================= SECTION 2: WHY COMPLIANCE MATTERS ================= -->
+  <!-- ================= SECTION 2: WHY COMPLIANCE MATTERS ================= -->
+  <main>
     <section class="why-section" id="about">
       <div class="container">
-        <!-- Top Header Row -->
+        <!-- Split Section Heading -->
         <div class="section-header-row">
           <div class="section-title-col">
             <h2 class="section-title">
@@ -216,9 +198,8 @@
           </div>
         </div>
 
-        <!-- Bottom Split Content -->
+        <!-- Illustration + 3 Cards -->
         <div class="why-content-grid">
-          <!-- Left Illustration -->
           <div class="why-visual">
             <img
               src="assets/Vector2.png"
@@ -228,18 +209,17 @@
             />
             <img
               src="assets/Section2-Image.png"
-              alt="Compliance Importance Illustration"
+              alt="Compliance Matters Illustration"
               class="why-main-img"
             />
           </div>
 
-          <!-- Right Feature Cards -->
           <div class="feature-cards-list">
             <article class="feature-card">
               <div class="feature-icon">
                 <img
                   src="assets/Regulatory Clarity.png"
-                  alt="Regulatory Clarity Icon"
+                  alt="Regulatory Clarity"
                 />
               </div>
               <div class="feature-body">
@@ -254,7 +234,7 @@
               <div class="feature-icon">
                 <img
                   src="assets/Hassle-Free Filings Clarity.png"
-                  alt="Hassle-Free Filings Icon"
+                  alt="Hassle-Free Filings"
                 />
               </div>
               <div class="feature-body">
@@ -269,7 +249,7 @@
               <div class="feature-icon">
                 <img
                   src="assets/Risk Protection.png"
-                  alt="Risk Protection Icon"
+                  alt="Risk Protection"
                 />
               </div>
               <div class="feature-body">
